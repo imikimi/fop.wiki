@@ -10,6 +10,9 @@ A useful language history chart
 * [[Self (programming language)]]
 * [[APL (programming language)]]
 * [[Haskel]]
+* [[Ruby]]
+* [[Python]]
+* [[Objective-C]]
 
 ## Links
 

@@ -12,6 +12,9 @@ A useful language history chart
 * [[Ruby]]
 * [[Python]]
 * [[Objective-C]]
+* [[Javascript]]
+* [[C++]]
+* [[Java]]
 
 ## Links
 

@@ -6,7 +6,6 @@ A useful language history chart
 ## Language List
 * [[Simula]]
 * [[SmallTalk]]
-  * [[StrongTalk]]
 * [[Self (programming language)]]
 * [[APL (programming language)]]
 * [[Haskel]]

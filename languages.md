@@ -4,12 +4,12 @@ A useful language history chart
 [[images/proglanghist.png]]
 
 ## Language List
-* Simula
-* SmallTalk
-  * StrongTalk
-* Self
-* APL
-* Haskel
+* [[Simula]]
+* [[SmallTalk]]
+  * [[StrongTalk]]
+* [[Self (programming language)]]
+* [[APL (programming language)]]
+* [[Haskel]]
 
 ## Links
 

@@ -1,8 +1,8 @@
 # Future of Programming
 This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by Jason Thane, Jason Strutz and Shane Brinkman-Davis.
 
-[[images/proglanghist.png]]
 # Pages
+* [[languages]]
 * [[goals]]
 * [[values]]
 * [[links]]

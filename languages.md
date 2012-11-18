@@ -1,10 +1,15 @@
 # Languages to Research
+A useful language history chart
+[zoom in](/images/proglanghist.png)
 [[images/proglanghist.png]]
 
+## Language List
 * Simula
 * SmallTalk
   * StrongTalk
 * Self
+* APL
+* Haskel
 
 ## Links
 

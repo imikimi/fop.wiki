@@ -13,7 +13,7 @@ A useful language history chart
 * [[Python]]
 * [[Objective-C]]
 * [[Javascript]]
-* [[C Plus Plus]|c++]
+* [[C++|C Plus Plus]]
 * [[Java]]
 
 ## Links

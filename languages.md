@@ -4,11 +4,15 @@ A useful language history chart
 [[images/proglanghist.png]]
 
 ## Language List
+* [[Ocaml]]
+* [[Erlang]]
+* [[Scala]]
+* [[Closure]]
 * [[Simula]]
 * [[SmallTalk]]
-* [[Self (programming language)]]
-* [[APL (programming language)]]
-* [[Haskel]]
+* [[Self|Self programming language]]
+* [[APL|APL programming language]]
+* [[Haskell]]
 * [[Ruby]]
 * [[Python]]
 * [[Objective-C]]

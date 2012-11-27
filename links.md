@@ -14,7 +14,7 @@
 
 # Papers
 
-* (No Silver Bullet)[http://faculty.salisbury.edu/~xswang/Research/Papers/SERelated/no-silver-bullet.pdf] <cite>Fred Brooks</cite>
+* [No Silver Bullet](http://faculty.salisbury.edu/~xswang/Research/Papers/SERelated/no-silver-bullet.pdf) <cite>Fred Brooks</cite>
 
 # Unsorted from Jason Strutz
 

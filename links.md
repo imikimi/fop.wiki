@@ -12,6 +12,10 @@
 * http://www.kickstarter.com/projects/adapteva/parallella-a-supercomputer-for-everyone
 * http://www.flowlang.net/ 
 
+# Papers
+
+* (No Silver Bullet)[http://faculty.salisbury.edu/~xswang/Research/Papers/SERelated/no-silver-bullet.pdf] <cite>Fred Brooks</cite>
+
 # Unsorted from Jason Strutz
 
 The history of haskell video: http://research.microsoft.com/en-us/um/people/simonpj/papers/history-of-haskell/index.htm (you'll have to tolerate the many inside jokes)

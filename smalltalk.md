@@ -1,6 +1,6 @@
 # SmallTalk
 
-[languages]
+[[languages]]
 
 ## StrongTalk
 

@@ -1,7 +1,4 @@
 # Languages to Research
-A useful language history chart
-[zoom in](/images/proglanghist.png)
-[[images/proglanghist.png]]
 
 ## Language List
 * [[Ocaml]]
@@ -19,6 +16,12 @@ A useful language history chart
 * [[Javascript]]
 * [[C++|C Plus Plus]]
 * [[Java]]
+
+## Language Chart
+
+A useful language history chart
+[zoom in](/images/proglanghist.png)
+[[images/proglanghist.png]]
 
 ## Links
 

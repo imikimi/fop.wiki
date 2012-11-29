@@ -16,6 +16,7 @@
 * [[Javascript]]
 * [[C++|C Plus Plus]]
 * [[Java]]
+* [[Mathematica]]
 
 ## Language Chart
 

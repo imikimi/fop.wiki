@@ -10,6 +10,7 @@
 # Interactive Execution / POET
 
 * [Inventing on Principle](http://vimeo.com/36579366) <cite>Bret Victor</cite>
+* [Learnable Programming](http://worrydream.com/LearnableProgramming/) <cite>Bret Victor</cite>
 
 # Parallel Processing Projects
 

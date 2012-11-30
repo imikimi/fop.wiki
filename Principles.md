@@ -21,3 +21,9 @@ No runtime cost should be out of the programmer's control.
 - Supporting a wide range of applications should be achieved through a wide range of libraries, not a bloated language.
 - Minimize the Language's Axioms; Maximize the Language's Libraries
 
+### Don't Repeat Yourself (DRY)
+This more applies to coders using a language, but the language should be designed so it is easy for coders to avoid copy-pasting code.
+
+### Code is Living
+There is no final version. Code is constantly updated and evolved. The better the Language + Environment supports this, the better the adoption.
+

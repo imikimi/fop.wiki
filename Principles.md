@@ -8,7 +8,7 @@
 
 [[POET]] - Principle of Exposure and Transparency
 
-### Simple Easy Powerful Fun (SEPF)
+### Simple, Easy, Powerful, Fun (SEPF)
  
 - Simple == Immediately obvious
 - Powerful includes Composable

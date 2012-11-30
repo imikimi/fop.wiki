@@ -31,3 +31,6 @@ There is no final version. Code is constantly updated and evolved. The better th
 - Defn Feature: any element of the UI or API that has a unique behavior
 - Defn Funcitonality: what the software can actually do
 
+### Tell, don't Ask
+> Procedural code gets information then makes decisions. Object-oriented code tells objects to do things. <cite>Alec Sharp</cite>
+Don't query an object's state and then make decisions. Instead tell the object what to do and let it worry about its own state.

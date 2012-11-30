@@ -1,3 +1,29 @@
 # Principle of Exposure and Transparency
 
 > Bugs become trivial with the right kind of exposure and enough transparency. <cite>Shane Brinkman-Davis</cite>
+
+> "Scientific advances are enabled by a technology advance that allows us to see what we have not been able to see before." -<cite>Lloyd Watts</cite> (Neuroscientist, quoted in "The Signulariy is Near" by Kerzweil p. 143)
+
+## What We Can't See
+
+### The Semantic Parse Tree
+
+How did the parser interpret your code? It should be trivial to know what the parser thinks your code means.
+
+### Compiler - Parse Tree -> Machine Code
+
+What optimizations where used? List them. Explain them. Explain them with the explicit context of the code that it was applied to. What optimizations couldn't be used because of insufficient information? What additional information could the programmer add to enable the optimization?
+
+### Runtime Heap
+
+We have almost no visualization of what the runtime heap looks like. A simple start would be to organize the heap in an artificial tree. Don't who all the tree at once, but determine how big each branch is and show its relative size compared to other branches. Size is just one stat to visualize. Here are some other ideas to visualize per branch:
+
+* bytes
+* objects
+* waste/overhead
+* cpu time (user/system/wall)
+* num objects created over time (all time / per unit-time)
+* parallel/serial activity
+* object age (newest/oldest/average/median)
+* depth
+* branching factor (min/max/av/median)

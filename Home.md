@@ -13,12 +13,12 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 * [[Technologies]]
 
 # Research
-* [[languages]]
 * [[people]]
 * [[links]]
   * [[stanford-ee380-colloquiums]]
 * [[prior art]]
 
 # Encyclopedia of Programming
+* [[Languages]]
 * [[history of programming]]
 * [[encyclopedia of computer science]]

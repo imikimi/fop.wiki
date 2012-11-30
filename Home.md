@@ -9,6 +9,7 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 * [[links]]
   * [[stanford-ee380-colloquiums]]
 * [[quotes]]
+* [[prior art]]
 
 # More Pages
 * [[history of programming]]

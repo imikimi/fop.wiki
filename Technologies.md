@@ -1,31 +1,32 @@
-# PARALLEL
+## Parallel Processing
 
 * [[Data-Flow]]
 * [[auto-locking]]
 * [[weightless-threads]]
 
-# DEV-ENV
+## Development Environment
 
 * [[Model-Oriented-Programming]]
 * [[Interactive-Execution]]
 * [[Full-stack POET]]
 
-# LANGUAGE
+## The Programming Model
 
 * Ruby-like
 * [[Interface-Oriented-Programming]]
 
-# RUNTIME
+## Runtime
 
-[[Environments]], [[Post-parallel-branching]]
+* [[Environments]]
+* [[Post-parallel-branching]]
 
-# PERFORMANCE
+## Single-Threaded Performance
 
 * [[ORP]]
 * [[optional-typing-for-performance]]
 * [[Object Inlining]]
 
-# COMMUNITY
+## Community
 
 * [[Live-Data]]
 * [[Peer-to-Peer App Store]]

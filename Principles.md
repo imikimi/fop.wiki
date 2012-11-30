@@ -40,3 +40,7 @@ Don't query an object's state and then make decisions. Instead tell the object w
 - Only talk to your immediate friends.
 - Bad Example: Dog.GetBody().GetTail().Wag(); (colloquially known as a 'Train Wreck')
 - Instead, use: Dog.ExpressHappiness();
+
+### Principle of Least Surprise (PLS)
+- or 'Principle of least astonishment'
+- Modern prog langs quote this as one of their core principles. It basically means things should do what you expect them to - no confusing hidden syntax. Python and Ruby exemplify good practices.

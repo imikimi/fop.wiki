@@ -40,13 +40,13 @@ Don't query an object's state and then make decisions. Instead tell the object w
 - Only talk to your immediate friends.
 Bad Example: 
 
-```
+```ruby
 dog.body.tail.wag # (colloquially known as a 'Train Wreck')
 ```
 
 Instead, use: 
 
-```
+```ruby
 dog.express_happiness
 ```
 

@@ -1,7 +1,7 @@
 # Future of Programming
 This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by Jason Thane, Jason Strutz and Shane Brinkman-Davis.
 
-# High and Mighty Pages
+# Manifesto
 
 * [[goals]]
 * [[values]]
@@ -12,7 +12,7 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 
 * [[Technologies]]
 
-# Other People's Stuff
+# Research
 * [[languages]]
 * [[people]]
 * [[links]]

@@ -40,11 +40,15 @@ Don't query an object's state and then make decisions. Instead tell the object w
 - Only talk to your immediate friends.
 Bad Example: 
 
-   ```dog.body.tail.wag # (colloquially known as a 'Train Wreck')
+```
+dog.body.tail.wag # (colloquially known as a 'Train Wreck')
+```
 
 Instead, use: 
 
-   ```dog.express_happiness
+```
+dog.express_happiness
+```
 
 ### Principle of Least Surprise (PLS)
 - or 'Principle of least astonishment'

@@ -2,6 +2,10 @@
 
 [The "Essence and Artifact" Design Principle](http://essenceandartifact.blogspot.com/2011/03/essence-and-artifact-design-principle.html)
 
+> Understand which constraints are essential and which are artificial. Once the artifacts have been identified, discard as many of them as possible from the design to approach the essential solutions for the problem.
+
+See also: [No Silver Bullet](http://en.wikipedia.org/wiki/No_Silver_Bullet) <cite>Fred Brooks</cite>
+
 ### POET
 
 [[POET]] - Principle of Exposure and Transparency

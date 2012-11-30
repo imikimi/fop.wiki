@@ -30,4 +30,4 @@ We have almost no visualization of what the runtime heap looks like. A simple st
 
 ### Constant Variations
 
-Constants which have arbitrary values often need to be visualized to figure out what the right value is. UI construction tools are one example (Interface Builder, "Visual" in Visual studio). Bret Victor has many good examples in: [learnable programming(http://worrydream.com/LearnableProgramming/).
+Constants which have arbitrary values often need to be visualized to figure out what the right value is. UI construction tools are one example (Interface Builder, "Visual" in Visual studio). Bret Victor has many good examples in: [learnable programming](http://worrydream.com/LearnableProgramming/).

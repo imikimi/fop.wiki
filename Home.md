@@ -8,13 +8,17 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 * [[principles]]
 * [[quotes]]
 
-# Pages
+# Project Details
+
+* [[Technologies]]
+
+# Other People's Stuff
 * [[languages]]
 * [[people]]
 * [[links]]
   * [[stanford-ee380-colloquiums]]
 * [[prior art]]
 
-# More Pages
+# Encyclopedia of Programming
 * [[history of programming]]
 * [[encyclopedia of computer science]]

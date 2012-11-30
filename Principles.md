@@ -27,7 +27,7 @@ This more applies to coders using a language, but the language should be designe
 ### Code is Living
 There is no final version. Code is constantly updated and evolved. The better the Language + Environment supports this, the better the adoption.
 
-### More Functionality with Less Features
+### More Functionality, Less Features
 - Defn Feature: any element of the UI or API that has a unique behavior
 - Defn Funcitonality: what the software can actually do
 

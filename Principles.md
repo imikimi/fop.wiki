@@ -1,7 +1,5 @@
 ### Essence and Artifact
 
-[[Essence and Artifact]]
-
 [The "Essence and Artifact" Design Principle](http://essenceandartifact.blogspot.com/2011/03/essence-and-artifact-design-principle.html)
 
 ### POET

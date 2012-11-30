@@ -4,7 +4,7 @@
 
 > Understand which constraints are essential and which are artificial. Once the artifacts have been identified, discard as many of them as possible from the design to approach the essential solutions for the problem.
 
-See also: [No Silver Bullet](http://en.wikipedia.org/wiki/No_Silver_Bullet) <cite>Fred Brooks</cite>
+See also: [No Silver Bullet - Essence and Accident in Software Engineering](http://en.wikipedia.org/wiki/No_Silver_Bullet) <cite>Fred Brooks</cite>
 
 ### POET
 

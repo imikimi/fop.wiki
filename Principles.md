@@ -38,12 +38,17 @@ Don't query an object's state and then make decisions. Instead tell the object w
 
 ### Law of Demeter
 - Only talk to your immediate friends.
-- Bad Example: Dog.GetBody().GetTail().Wag(); (colloquially known as a 'Train Wreck')
-- Instead, use: Dog.ExpressHappiness();
+Bad Example: 
+
+   dog.body.tail.wag # (colloquially known as a 'Train Wreck')
+
+Instead, use: 
+
+   dog.express_happiness
 
 ### Principle of Least Surprise (PLS)
 - or 'Principle of least astonishment'
 - Modern prog langs quote this as one of their core principles. It basically means things should do what you expect them to - no confusing hidden syntax. Python and Ruby exemplify good practices.
 
 ### Boring Work Principle
-- If your computer based work ever seems boring or redundant, there should be a way to make the computer do it for you.
+If your computer based work ever seems boring or redundant, there should be a way to make the computer do it for you.

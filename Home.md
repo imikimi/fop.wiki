@@ -3,10 +3,10 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 
 # High and Mighty Pages
 
-* [[principles]]
 * [[goals]]
-* [[quotes]]
 * [[values]]
+* [[principles]]
+* [[quotes]]
 
 # Pages
 * [[languages]]

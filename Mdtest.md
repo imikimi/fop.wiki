@@ -27,7 +27,7 @@ Custom links:
   [linked text](http://thelink.com "Optional Title")
 
 Images:
-  ![mouse-over text](/assets/favicon.png)
+  ![mouse-over text](http://imikimi.com/images/browser_lite/logo_small.png?1353454576)
 
 # Horizontal line
 

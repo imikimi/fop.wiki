@@ -4,13 +4,22 @@
 
 # Inspiring Talks
 
-* [Alan Kay - Normal Considered Harmful](http://www.youtube.com/watch?v=FvmTSpJU-Xc&feature=youtu.be)
-* [Jim McCarthy at Missoula BarCamp 2012 - "Magnificence"](http://vimeo.com/40402597)
+* [Normal Considered Harmful](http://www.youtube.com/watch?v=FvmTSpJU-Xc&feature=youtu.be) <cite>Alan Kay</cite>
+* [Magnificence](http://vimeo.com/40402597) <cite>Jim McCarthy</cite> at Missoula BarCamp 2012 
+
+# Interactive Execution / POET
+
+* [Inventing on Principle](http://vimeo.com/36579366) <cite>Bret Victor</cite>
+* [Learnable Programming](http://worrydream.com/LearnableProgramming/) <cite>Bret Victor</cite>
 
 # Parallel Processing Projects
 
 * http://www.kickstarter.com/projects/adapteva/parallella-a-supercomputer-for-everyone
 * http://www.flowlang.net/ 
+
+# Papers
+
+* [No Silver Bullet - Essence and Accident in Software Engineering](http://faculty.salisbury.edu/~xswang/Research/Papers/SERelated/no-silver-bullet.pdf) <cite>Fred Brooks</cite>
 
 # Unsorted from Jason Strutz
 

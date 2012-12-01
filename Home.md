@@ -1,15 +1,24 @@
 # Future of Programming
 This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by Jason Thane, Jason Strutz and Shane Brinkman-Davis.
 
-# Pages
-* [[languages]]
-* [[people]]
+# Manifesto
+
 * [[goals]]
 * [[values]]
-* [[links]]
-  * [[stanford-ee380-colloquiums]]
+* [[principles]]
 * [[quotes]]
 
-# More Pages
+# Project Details
+
+* [[Technologies]]
+
+# Research
+* [[people]]
+* [[links]]
+  * [[stanford-ee380-colloquiums]]
+* [[prior art]]
+
+# Encyclopedia of Programming
+* [[Languages]]
 * [[history of programming]]
 * [[encyclopedia of computer science]]

@@ -10,6 +10,10 @@
 * Fall 2008: Google App Engine: Run your web application on Google's Infrastructure (Guido van Rossum - inventor of Python - they get off-topic and talk python a bit in this pres)
 * Spring 2008: Dynamic Languages Strike Back (Steve Yegge)
 
+## Interactive Execution
+
+* Winter 2012: Science, Mathematica, and the Making of Wolfram|Alpha (Stephen Wolfram)
+
 ## Runtimes / Compilers
 * Spring 2010: HipHop Compiler for PHP (Haiping Zhao - Facebook)
 * Winter 2011: Python in Python - The PyPy system (Armin Rigo)

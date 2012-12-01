@@ -113,3 +113,5 @@ The Benefits of MVC
 1. MVC allows data-engineers, UX designers and system experts focus on what they do best.
 2. MVC is a reliably excellent way to compartmentalize complexity.
 3. The model, view and controller can evolve much faster independently than they could as a monolithic whole.
+
+[[images/MVC_role_diagram.png]]

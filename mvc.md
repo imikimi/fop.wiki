@@ -48,6 +48,13 @@ The controller is the application. The view and the model are libraries the cont
 
 The controller is everything else. MVC might as well be MV. The important thing is separating the model and the view from everything else. The controller may actually be several different modules with different APIs.
 
+In Images
+=========
+
+[[mvc_decoupling_1.PNG]]
+[[mvc_decoupling_2.PNG]]
+[[mvc_decoupling_3.PNG]]
+
 Separation of Concerns
 ==================
 

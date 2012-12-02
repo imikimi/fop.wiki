@@ -1,22 +1,16 @@
 
-Seeing MVC Clearly
+The Model-View-Controller Pattern - 
 ==================
 
-The Model View Controller pattern (MVC) was first [described](http://heim.ifi.uio.no/~trygver/1979/mvc-1/1979-05-MVC.pdf) at Xerox PARC by Trygve Reenskaug in 1979:
-
-> MVC was conceived as a general solution to the problem of users controlling a large and complex data set. The hardest part was to hit upon good names for the different architectural components. Model-View-Editor was the first set. After long discussions, particularly with Adele Goldberg, we ended with the terms Model-View-Controller. 
-
-> <cite>[Trygve Reenskaug](http://heim.ifi.uio.no/~trygver/themes/mvc/mvc-index.html)</cite>
-
-I've spent a lot of time using and thinking about MVC. I've been striving to better define the three rolls of MVC and better understand the benefits and trade-offs of the pattern. Below are my thoughts.
+I've spent a lot of time using and thinking about MVC. I've been striving to better define the three rolls of MVC and better understand the benefits and trade-offs of the pattern. I've looked on the web for a clear description and have yet to find one. Please let me know if you find other good descriptions. This post is my conclusions on exactly what MVC is, how to use it and why you should use it.
 
 Definitions
 ========
 
 I have not found a definition for each of the three roles of MVC on that I find sufficient. Most definitions give a feel for each role, but they don't provide concrete guidelines for deciding where to draw the MVC lines in a particular application.
 
-Model
------
+### Model
+
 
 The model's job is to hide and protect the user's important data. This is the data the user might want to access in 10 years. This is the data that has real-world significance. The model draws a line between the data the user cares about preserving and the data that is temporary or can be re-generated from the model.
 
@@ -24,15 +18,13 @@ The model is the actual bytes and the structure of those bytes that encodes thei
 
 More than any other part of the system it is important to maintain a well defined API for the model. In order for the model to do its job properly, all methods of extracting and altering the data must be well defined, understood and enforced.
 
-View
-----
+### View
 
 The view is the public face of a program. More than any other part, it will effect how the user -feels- about the system. The attributes that make a view great are as much determined by psychology and aesthetics as they are by engineering and science. The view's primary job is to communicate the data to the user as effectively as possible. It's secondary job is to present and communicate to the user the interface for manipulating the view and presented data.
 
 The view's modular boundary isolates all aesthetic concerns. All presentation assets, such as images, fonts, styles and layouts, belong in the view. The view code should only transform data into pixels. The view may have hooks for specifying which elements are to receive user inputs, but all input processing should be done in the controller. The focus of the view is letting the UX designer worry about how the data and interface are presented.
 
-Controller
-----------
+### Controller
 
 The controller's job is largely about plumbing. It extracts information from the database, does some preliminary processing and hands it to the view to be presented. Then, it takes user inputs, validates them, performs alterations to the model on the user's behalf and updates one or more views.
 
@@ -97,8 +89,15 @@ MVC creates a strongly decoupled system. By minimizing the interface between eac
 
 Decoupling the model allows all kinds of changes to be made without touching the controllers or views. It is nearly trivial to maintain backward compatibility when changing a file format: make two models, one for each version. It is much easier to add or remove information from the model. Placing all model related code behind a well defined API allows you do make powerful changes to the performance of the model. For example, you could add automatic indexes for accelerated queries.
 
-Alternative Description of MVC from Apple
+History and Links
 ==========
+
+The Model View Controller pattern (MVC) was first [described](http://heim.ifi.uio.no/~trygver/1979/mvc-1/1979-05-MVC.pdf) at Xerox PARC by Trygve Reenskaug in 1979:
+
+> MVC was conceived as a general solution to the problem of users controlling a large and complex data set. The hardest part was to hit upon good names for the different architectural components. Model-View-Editor was the first set. After long discussions, particularly with Adele Goldberg, we ended with the terms Model-View-Controller. 
+
+> <cite>[Trygve Reenskaug](http://heim.ifi.uio.no/~trygver/themes/mvc/mvc-index.html)</cite>
+
 
 This is the best description I was able to find on the net as-of
 
@@ -107,6 +106,7 @@ This is the best description I was able to find on the net as-of
 > Object-oriented programs benefit in several ways by adapting the MVC design pattern for their designs. Many objects in these programs tend to be more reusable and their interfaces tend to be better defined. The programs overall are more adaptable to changing requirements - in other words, they are more easily extensible than programs that are not based on MVC.
 
 > <cite>[Apple's Objective-C Doc](https://developer.apple.com/library/ios/#documentation/general/conceptual/CocoaEncyclopedia/Model-View-Controller/Model-View-Controller.html)
+
 
 Conclusion
 =========

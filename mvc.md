@@ -107,11 +107,13 @@ MVC is a good modularization for so many systems because the analytical work of 
 
 Perhaps the most important aspect of MVC concerns the long term maintainability of code. MVC decouples the system's three main components allowing them to evolve independently.
 
-In a monolithic system there are many opportunities for coupling artifacts. Changes to the visual layout, data-hiding or visual encoding can effect data on disk. They can even break backward compatibility. In the other direction, changes in how data is stored such as adding or removing fields, or restructuring for increased reliability, consistency or efficiency could become visible to the end user. Not only do changes anywhere in the system potentially effect all other parts of the system, but because of those large scale implications, in large projects, any number of people may need to be consulted before proceeding.
+In a monolithic system there are many opportunities for coupling artifacts. Changes to the visual layout, data-hiding or visual encoding can effect data on disk. They can even break backward compatibility. In the other direction, changes in how data is stored such as adding or removing fields, or restructuring for increased reliability, consistency or efficiency could break views or be exposed directly to the end user. Not only do changes anywhere in the system potentially effect all other parts of the system, but because of those large scale implications, in large projects any number of people may need to be consulted before proceeding.
 
 MVC creates a strongly decoupled system. By minimizing the interface between each part and making sure each concern is handled by the right component, most changes only effect the component being changed. Decoupled views, for example, can change their presentation and even present new slices and summations of the data with no change to the model and little change to the controller.
 
-Decoupling the model allows all kinds of changes to be made without touching the controllers or views. It is nearly trivial to maintain backward compatibility when changing a file format: make two models, one for each version. It is much easier to add or remove information from the model. Placing all model related code behind a well defined API allows you do make powerful changes to the performance of the model. For example, you could add automatic indexes for accelerated queries.
+Decoupling the model allows all kinds of changes to be made without touching the controllers or views. It is nearly trivial to maintain backward compatibility when changing a file format: make two models, one for each version. It is much easier to add or remove information from the model. Placing all model related code behind a well defined API allows you do make powerful changes to the performance of the model such as adding indexes for accelerated queries.
+
+Sometimes it is impossible to make changes in a monolithic system that are trivial in a well modularized MVC system. Decoupling allows changes which were previously impossible and increases programmer productivity. The model, view and controller can evolve much faster independently than they could as a monolithic whole.
 
 An Alternative Description
 ---
@@ -141,7 +143,7 @@ The gospel of MVC as I've come to understand it comes down to three carefully ch
 ### Benefits of MVC
 
 1. MVC allows data-engineers, UX designers and system experts focus on what they do best.
-2. MVC is a reliably excellent way to compartmentalize complexity.
+2. MVC is an excellent way to compartmentalize complexity and isolate mental modes.
 3. The model, view and controller can evolve much faster independently than they could as a monolithic whole.
 
 (c) Shane Brinkman-Davis, December 2012

@@ -51,9 +51,9 @@ The controller is everything else. MVC might as well be MV. The important thing 
 In Images
 =========
 
-[[mvc_decoupling_1.PNG]]
-[[mvc_decoupling_2.PNG]]
-[[mvc_decoupling_3.PNG]]
+[[/images/mvc_decoupling_1.PNG]]
+[[/images/mvc_decoupling_2.PNG]]
+[[/images/mvc_decoupling_3.PNG]]
 
 Separation of Concerns
 ==================

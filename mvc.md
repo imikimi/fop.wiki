@@ -8,7 +8,7 @@ The Model-View-Controller pattern (MVC) was first [described](http://heim.ifi.ui
 
 > <cite>[Trygve Reenskaug](http://heim.ifi.uio.no/~trygver/themes/mvc/mvc-index.html)</cite>
 
-Since then it has become the central pattern of virtually every application framework from the desktop to the web to mobile. I've spent a lot of time using and thinking about MVC. I'm beginning to a new level of clarity in understanding MVC for myself. I'd like to share with you what I've found.
+Since then it has become the central pattern of virtually every application framework from the desktop to the web to mobile. I've learned MVC from using frameworks such as Rails and Cocoa, but I never felt I fully understood it. I wanted to understand MVC better, so I went in search of answers. After considerably more effort than I expected, I think I found them. This page is my current, best understanding of what MVC is and why it matters.
 
 What is MVC?
 ----
@@ -17,13 +17,13 @@ What is MVC?
 
 ![Monolithic Program](/images/mvc_decoupling_1.PNG)
 
-### and modularizing it...
+### and pulling it apart it...
 ![Separating out roles](/images/mvc_decoupling_2.PNG)
 
 ### into three well-defined roles with well-defined relationships:
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_3.PNG)
 
-There can be any number of models, views and controllers. The communication channels between the MVC components has an intentional limitation, though: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other.
+In general, there can be any number of models, views and controllers. The communication channels between the MVC components has an intentional limitation, though: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other.
 
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_4.PNG)
 
@@ -33,7 +33,7 @@ Now that we have a high-level idea of the structure of a MVC program, let's look
 
 ### The Model Role
 
-The model's job is to hide and protect the user's important data. This is the data the user might want to access in 10 years. This is the data that has real-world significance. The model draws a line between the data the user cares about preserving and the data that is temporary or can be re-generated from the model.
+The model's job is to hide and protect the user's important data. This is the data the user might want to access in 10 years, the data that has real-world significance. The model draws a line between the data the user cares about preserving and the data that is temporary or can be re-generated from the model.
 
 The model is the actual bytes and the structure of those bytes that encodes their meaning. The model is responsible for ensuring data integrity and consistency. Last, the model must provide efficient methods for querying and altering that data.
 
@@ -71,6 +71,7 @@ With the roles of MVC defined, the benefits start to suggest themselves. Let's m
 ### Separation of Concerns
 
 > "The central idea behind MVC is code reusability and separation of concerns."
+
 > <cite>[yiiframework.com](http://www.yiiframework.com/doc/guide/1.1/en/basics.best-practices)</cite>
 
 MVC identifies <em>a very specific set of concerns</em> that are repeated in virtually every programming project:

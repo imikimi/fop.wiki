@@ -40,7 +40,7 @@ In Images
 =========
 
 ### MVC is a pattern for taking a program...
-   [[/images/mvc_decoupling_1.PNG]]
+    \includegraphics[keepaspectratio,width=\textwidth, height=.8\textheight]{/images/mvc_decoupling_1.PNG}
    
 ### and separating it out...
    [[/images/mvc_decoupling_2.PNG]]

@@ -2,15 +2,34 @@
 The Model-View-Controller Pattern - 
 ==================
 
-I've spent a lot of time using and thinking about MVC. I've been striving to better define the three rolls of MVC and better understand the benefits and trade-offs of the pattern. I've looked on the web for a clear description and have yet to find one. Please let me know if you find other good descriptions. This post is my conclusions on exactly what MVC is, how to use it and why you should use it.
+The Model View Controller pattern (MVC) was first [described](http://heim.ifi.uio.no/~trygver/1979/mvc-1/1979-05-MVC.pdf) at Xerox PARC by Trygve Reenskaug in 1979:
 
-Definitions
-========
+> MVC was conceived as a general solution to the problem of users controlling a large and complex data set. The hardest part was to hit upon good names for the different architectural components. Model-View-Editor was the first set. After long discussions, particularly with Adele Goldberg, we ended with the terms Model-View-Controller. 
 
-I have not found a definition for each of the three roles of MVC on that I find sufficient. Most definitions give a feel for each role, but they don't provide concrete guidelines for deciding where to draw the MVC lines in a particular application.
+> <cite>[Trygve Reenskaug](http://heim.ifi.uio.no/~trygver/themes/mvc/mvc-index.html)</cite>
+
+Since then it has become the central pattern of virtually every application framework from the desktop to the web to mobile. I've spent a lot of time using and thinking about MVC. I'm beginning to a new level of clarity in understanding MVC for myself. I'd like to share with you what I've found.
+
+What is Model, View and Controller?
+----
+
+### MVC is a pattern for taking a program...
+
+![Monolithic Program](/images/mvc_decoupling_1.PNG)
+   
+### and separating it out...
+![Separating out roles](/images/mvc_decoupling_2.PNG)
+   
+### into well defined three well defined roles with well defined relationships:
+![Model-View-Controller (MVC)](/images/mvc_decoupling_3.PNG)
+
+Everything in the system can fit into a model, view or controller role. There can be any number of models, views and controllers. The communication channels between the MVC components has an intentional limitation, though: connections are only between controllers and models or views. Views should never talk to other views or models and visa versa.
+
+> NOTE: Advanced systems might use MVC hierarchically. 
+
+Now that we have a high-level idea of the structure of a MVC program, let's look at the three roles in detail.
 
 ### Model
-
 
 The model's job is to hide and protect the user's important data. This is the data the user might want to access in 10 years. This is the data that has real-world significance. The model draws a line between the data the user cares about preserving and the data that is temporary or can be re-generated from the model.
 
@@ -36,21 +55,14 @@ The controller is the application. The view and the model are libraries the cont
 
 The controller is everything else. MVC might as well be MV. The important thing is separating the model and the view from everything else. The controller may actually be several different modules with different APIs.
 
-In Images
-=========
+### MVC Roles Diagram
 
-### MVC is a pattern for taking a program...
+![Model-View-Controller Roles](/images/mvc_role_diagram.png)
 
-[alt text](/images/mvc_decoupling_1.PNG)@100
-   
-### and separating it out...
-   [[/images/mvc_decoupling_2.PNG]]
-   
-### into well defined components with well defined interfaces between them:
-   [[/images/mvc_decoupling_3.PNG]]
+Benefits of MVC
+---
 
-Separation of Concerns
-==================
+### Separation of Concerns
 
 > "The central idea behind MVC is code reusability and separation of concerns."
 > <cite>[yiiframework.com](http://www.yiiframework.com/doc/guide/1.1/en/basics.best-practices)</cite>
@@ -77,15 +89,15 @@ MVC concerns by people:
 
 These are very different people. Sometimes we are forced to wear more than one of these hats, but ideally you'd have different people responsible for each of these three concerns. MVC lets people with different expertise focus on what they do best.
 
-Managing Complexity
-====================
+### Managing Complexity
+
 
 MVC is an abstraction, and like many abstractions it adds complexity. However, like good abstractions, it can help compartmentalize complexity. This reduces the amount of complexity in each part of the system.
 
 MVC is a special case of the general concept of modularity. It is a surprisingly good first-pass for designing a system's modularity. But why? Why is it usually better than the alternatives? The way MVC separates concerns is exceptionally well alignment with the real-world. As discussed in the separation of concerns section above, it closely parallels how we learn and think about the skills required and the kind of specialists society produces.
 
-Couping & Evolution
-========
+### Couping & Evolution
+
 
 Perhaps the most important aspect of MVC concerns the long term maintainability of code. MVC decouples the system's 3 main components allowing them to evolve independently.
 
@@ -95,17 +107,10 @@ MVC creates a strongly decoupled system. By minimizing the interface between eac
 
 Decoupling the model allows all kinds of changes to be made without touching the controllers or views. It is nearly trivial to maintain backward compatibility when changing a file format: make two models, one for each version. It is much easier to add or remove information from the model. Placing all model related code behind a well defined API allows you do make powerful changes to the performance of the model. For example, you could add automatic indexes for accelerated queries.
 
-History and Links
-==========
+An Alternative Description
+---
 
-The Model View Controller pattern (MVC) was first [described](http://heim.ifi.uio.no/~trygver/1979/mvc-1/1979-05-MVC.pdf) at Xerox PARC by Trygve Reenskaug in 1979:
-
-> MVC was conceived as a general solution to the problem of users controlling a large and complex data set. The hardest part was to hit upon good names for the different architectural components. Model-View-Editor was the first set. After long discussions, particularly with Adele Goldberg, we ended with the terms Model-View-Controller. 
-
-> <cite>[Trygve Reenskaug](http://heim.ifi.uio.no/~trygver/themes/mvc/mvc-index.html)</cite>
-
-
-This is the best description I was able to find on the net as-of
+A lot of great people have contributed to the community of MVC over the past 20+ years. Apple has been a strong proponent of MVC design at least since the introduction of OSX. The modern Macintosh operating system is based strongly on Objective-C which in turn is a marriage of C and SmallTalk ideas. Since MVC was the "smalltalk way", it's only natural for OSX to follow. Apple has a nice description of MVC in their documentation:
 
 > The Model-View-Controller design pattern (MVC) is quite old. Variations of it have been around at least since the early days of Smalltalk. It is a high-level pattern in that it concerns itself with the global architecture of an application and classifies objects according to the general roles they play in an application. It is also a compound pattern in that it comprises several, more elemental patterns.
 
@@ -113,26 +118,22 @@ This is the best description I was able to find on the net as-of
 
 > <cite>[Apple's Objective-C Doc](https://developer.apple.com/library/ios/#documentation/general/conceptual/CocoaEncyclopedia/Model-View-Controller/Model-View-Controller.html)
 
-
 Conclusion
 =========
 
 All of these benefits are generic benefits of modularization. The question is not if you should modularize your system, but rather -how- you should do it. Model-View-Controller is an excellent first pass for modularizing a system. The gospel of MVC as I've come top understand it comes down to three carefully chosen definitions and three key benefits.
 
-The Definitions of MVC
-----------------------
+### Definitions of MVC
+
 
 * **Model:** The methods to consistently store, querying and altering the system's important data
 * **View:** A set of static assets and minimal methods for communicating data to the user or computer client
 * **Controller:** The methods for receiving, interpreting, validating and responding to user inputs and other external events
 
-The Benefits of MVC
--------------------
+### Benefits of MVC
 
 1. MVC allows data-engineers, UX designers and system experts focus on what they do best.
 2. MVC is a reliably excellent way to compartmentalize complexity.
 3. The model, view and controller can evolve much faster independently than they could as a monolithic whole.
-
-[[images/mvc_role_diagram.png]]
 
 (c) Shane Brinkman-Davis, December 2012

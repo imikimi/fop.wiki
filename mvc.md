@@ -2,15 +2,11 @@
 Seeing MVC Clearly
 ==================
 
-> The Model-View-Controller design pattern (MVC) is quite old. Variations of it have been around at least since the early days of Smalltalk. It is a high-level pattern in that it concerns itself with the global architecture of an application and classifies objects according to the general roles they play in an application. It is also a compound pattern in that it comprises several, more elemental patterns.
+The Model View Controller pattern (MVC) was first [described](http://heim.ifi.uio.no/~trygver/1979/mvc-1/1979-05-MVC.pdf) at Xerox PARC by Trygve Reenskaug in 1979:
 
-> Object-oriented programs benefit in several ways by adapting the MVC design pattern for their designs. Many objects in these programs tend to be more reusable and their interfaces tend to be better defined. The programs overall are more adaptable to changing requirements - in other words, they are more easily extensible than programs that are not based on MVC. Moreover, many technologies and architectures in Cocoa — such as bindings, the document architecture, and scriptability - are based on MVC and require that your custom objects play one of the roles defined by MVC.
+> MVC was conceived as a general solution to the problem of users controlling a large and complex data set. The hardest part was to hit upon good names for the different architectural components. Model-View-Editor was the first set. After long discussions, particularly with Adele Goldberg, we ended with the terms Model-View-Controller. 
 
-> <cite>[Apple's Objective-C Doc](https://developer.apple.com/library/ios/#documentation/general/conceptual/CocoaEncyclopedia/Model-View-Controller/Model-View-Controller.html)
-
-The Model View Controller pattern (MVC) was first [described](http://heim.ifi.uio.no/~trygver/1979/mvc-1/1979-05-MVC.pdf)) at Xerox PARC by Trygve Reenskaug in 1979:
-
-> MVC was conceived as a general solution to the problem of users controlling a large and complex data set. The hardest part was to hit upon good names for the different architectural components. Model-View-Editor was the first set. After long discussions, particularly with Adele Goldberg, we ended with the terms Model-View-Controller. <cite>[Trygve Reenskaug](http://heim.ifi.uio.no/~trygver/themes/mvc/mvc-index.html)</cite>
+> <cite>[Trygve Reenskaug](http://heim.ifi.uio.no/~trygver/themes/mvc/mvc-index.html)</cite>
 
 I've spent a lot of time using and thinking about MVC. I've been striving to better define the three rolls of MVC and better understand the benefits and trade-offs of the pattern. Below are my thoughts.
 
@@ -101,6 +97,16 @@ MVC creates a strongly decoupled system. By minimizing the interface between eac
 
 Decoupling the model allows all kinds of changes to be made without touching the controllers or views. It is nearly trivial to maintain backward compatibility when changing a file format: make two models, one for each version. It is much easier to add or remove information from the model. Placing all model related code behind a well defined API allows you do make powerful changes to the performance of the model. For example, you could add automatic indexes for accelerated queries.
 
+Alternative Description of MVC from Apple
+==========
+
+This is the best description I was able to find on the net as-of
+
+> The Model-View-Controller design pattern (MVC) is quite old. Variations of it have been around at least since the early days of Smalltalk. It is a high-level pattern in that it concerns itself with the global architecture of an application and classifies objects according to the general roles they play in an application. It is also a compound pattern in that it comprises several, more elemental patterns.
+
+> Object-oriented programs benefit in several ways by adapting the MVC design pattern for their designs. Many objects in these programs tend to be more reusable and their interfaces tend to be better defined. The programs overall are more adaptable to changing requirements - in other words, they are more easily extensible than programs that are not based on MVC.
+
+> <cite>[Apple's Objective-C Doc](https://developer.apple.com/library/ios/#documentation/general/conceptual/CocoaEncyclopedia/Model-View-Controller/Model-View-Controller.html)
 
 Conclusion
 =========
@@ -121,4 +127,6 @@ The Benefits of MVC
 2. MVC is a reliably excellent way to compartmentalize complexity.
 3. The model, view and controller can evolve much faster independently than they could as a monolithic whole.
 
-[[images/MVC_role_diagram.png]]
+[[images/mvc_role_diagram.png]]
+
+(c) Shane Brinkman-Davis, December 2012

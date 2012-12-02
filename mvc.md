@@ -39,8 +39,11 @@ The controller is everything else. MVC might as well be MV. The important thing 
 In Images
 =========
 
+MVC is a pattern for taking a program...
 [[/images/mvc_decoupling_1.PNG]]
+and separating it out...
 [[/images/mvc_decoupling_2.PNG]]
+into well defined components with well defined interfaces between them:
 [[/images/mvc_decoupling_3.PNG]]
 
 Separation of Concerns

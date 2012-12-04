@@ -20,7 +20,7 @@ Let's start with a simple, visual definition.
 ### and pulling it apart it...
 ![Separating out roles](/images/mvc_decoupling_2.PNG)
 
-### into three well-defined roles with well-defined relationships:
+### into modules with three well-defined roles:
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_3.PNG)
 
 In general, there can be any number of model, view and controller modules. The communication channels between the modules has an intentional limitation, though: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other.
@@ -33,15 +33,15 @@ Now that we have a high-level idea of the structure of a MVC program, let's look
 
 ### The Model Role
 
-The model's job is to hide and protect the user's important data. This is the data the user might want to access in 10 years, the data that has real-world significance. The model draws a line between the data the user cares about preserving and the data that is temporary or can be re-generated from the model.
+The model's job is to hide and protect the user's important data. This is the data the user might want to access in 10 years - the data that has real-world significance. The model draws a line between the data the user cares about preserving and the data that is temporary or can be re-generated from the model.
 
-The model is the actual bytes and the structure of those bytes that encodes their meaning. The model is responsible for ensuring data integrity and consistency. Last, the model must provide efficient methods for querying and altering that data.
+The internals of the model are responsible for storing the actual bytes that represent the user's data. The model is also responsible for ensuring the integrity and consistency of that data. Last, the model must provide efficient methods for querying and altering the data.
 
-More than any other part of the system it is important to maintain a well defined API for the model. In order for the model to do its job properly, all methods of extracting and altering the data must be well defined, understood and enforced.
+More than any other part of the system it is important to maintain a well defined API for the model. In order for the model to do its job properly, all methods of extracting and altering the data must be well defined, understood and respected.
 
 ### The View Role
 
-The view is the public face of a program. More than any other part, it will effect how the user *feels* about the system. The attributes that make a view great are as much determined by psychology and aesthetics as they are engineering and science. The view's primary job is to communicate the data to the user as effectively as possible. It's secondary job is to present and communicate to the user the interactive nature of the interface.
+The view is the public face of a system. It determines the user *feels* about the system. The attributes that make a view great are as much determined by psychology and aesthetics as they are engineering and science. The view's primary job is to communicate the data to the user as effectively as possible. It's secondary job is to present and communicate to the user the interactive nature of the interface.
 
 The view's modular boundary isolates all aesthetic concerns. All presentation assets, such as images, fonts, styles and layouts, belong in the view. The view code should only transform data into pixels. The view may have hooks for specifying which elements are to receive user inputs, but all input processing should be done in the controller. The focus of the view is letting the UX designer worry about how the data and interface are presented.
 

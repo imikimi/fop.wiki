@@ -126,7 +126,7 @@ Many great people have contributed to MVC over the past 30+ years. Apple has bee
 
 > <cite>[Objective-C & Cocoa Documentation](https://developer.apple.com/library/ios/#documentation/general/conceptual/CocoaEncyclopedia/Model-View-Controller/Model-View-Controller.html)
 
-## The Key Things to Remember About MVC
+## The Essence of MVC
 
 
 The question is not *if* you should modularize your system but *how*. Model-View-Controller is an excellent first pass. If you are programming in an object-oriented language you almost certainly should be using it. 

@@ -138,7 +138,7 @@ The gospel of MVC as I've come to understand it comes down to three carefully ch
 
 * **Model:** Methods to consistently store, query and alter important data
 * **View:** Static assets and methods for communicating data and interface to human or computer clients
-* **Controller:** Methods for receiving, interpreting, validating, acting on and responding to client inputs or other events
+* **Controller:** Methods for receiving, interpreting, validating, acting on and responding to client inputs or other events. Controllers are the only modules allowed to talk to other modules.
 
 ### Benefits of MVC
 

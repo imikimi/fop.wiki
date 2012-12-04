@@ -23,7 +23,7 @@ Let's start with a simple, visual definition.
 ### into modules with three well-defined roles:
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_3.PNG)
 
-In general, there can be any number of model, view and controller modules. The communication channels between the modules has an intentional limitation, though: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other.
+In general, there can be any number of model, view and controller modules. The communication channels between the modules has an one important limitation: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other.
 
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_4.PNG)
 
@@ -33,34 +33,34 @@ Now that we have a high-level idea of the structure of a MVC program, let's look
 
 ### The Model Role
 
-The model's job is to hide and protect the user's important data. This is the data the user might want to access in 10 years - the data that has real-world significance. The model draws a line between the data the user cares about preserving and the data that is temporary or can be re-generated from the model.
+A model's job is to hide and protect the user's important data. This is the data the user might want to access in 10 years - the data that has real-world significance. The model role draws a line between the data the user cares about preserving and the data that is temporary or can be re-generated from the models.
 
-The internals of the model are responsible for storing the actual bytes that represent the user's data. The model is also responsible for ensuring the integrity and consistency of that data. Last, the model must provide efficient methods for querying and altering the data.
+The internals of a model are responsible for storing the actual bytes that represent the user's data. Models are also responsible for ensuring the integrity and consistency of their data. Last, a model must provide efficient methods for querying and altering its data.
 
-More than any other part of the system it is important to maintain a well defined API for the model. In order for the model to do its job properly, all methods of extracting and altering the data must be well defined, understood and respected.
+More than any other part of the system it is important to maintain a well defined API for each model. In order for a model to do its job properly, all methods of extracting and altering its data must be well defined, understood and respected.
 
 ### The View Role
 
-The view is the public face of a system. It determines the user *feels* about the system. The attributes that make a view great are as much determined by psychology and aesthetics as they are engineering and science. The view's primary job is to communicate the data to the user as effectively as possible. It's secondary job is to present and communicate to the user the interactive nature of the interface.
+Views are the public face of a system. They determine how a user *feels* about the system. The attributes that make a view great are as much determined by psychology and aesthetics as engineering and science. A view's primary job is to communicate data to the user as effectively as possible. Their secondary job is to communicate the interactive nature of the interface.
 
-The view's modular boundary isolates all aesthetic concerns. All presentation assets, such as images, fonts, styles and layouts, belong in the view. The view code should only transform data into pixels. The view may have hooks for specifying which elements are to receive user inputs, but all input processing should be done in the controller. The focus of the view is letting the UX designer worry about how the data and interface are presented.
+Views encompass all aesthetic concerns of their system. All presentation assets, such as images, fonts, styles and layouts, belong in a view. Code that transforms data into pixels also belongs in the views. The view may even have hooks for specifying which elements are to receive user inputs, but all input processing should be done in the controller. The focus of the view is letting the UX designer worry about how the data and interface are presented.
 
 ### The Controller Role
 
-The controller's job is processing user inputs and coordinating the model and the view. Initially, it extracts information from the model, does some preliminary processing and hands it to the view to be presented. Then, it takes user inputs, validates them, performs alterations to the model on the user's behalf and updates the view.
+A controller's job is to process user inputs and coordinate the relevant views and models. In the simple case, it starts by extracting information from a models, doing some preliminary processing and then handing the processed data to a view to be presented. When new user inputs arrive, the controller validates them, performs alterations to the model on the user's behalf and updates the view.
 
-The controller's modular boundary is not as well defined as the view's and the model's. The controller does everything the model and view don't do. However, its  structure is well defined by the system's use-cases. Controllers are structured around *how* the system will be used. They provide the glue between any number of views and any number of ways to extract and alter data from the model and align them to fulfill the user's requests.
+The controller role's modular boundary is not as well defined as the view or model roles.  Controllers do everything models and views don't. However, they tend to have a structure which is well defined by the system's use-cases. Controllers are organized around *how* the system will be used. They provide the glue between any number of views and any number of ways to extract and alter data from the models and align them to fulfill the user's needs.
 
 ### MVC Roles and Relationships Diagram
 
-This diagram summerizes the definition of MVC, each of its roles and their relationships:
+This diagram summarizes the MVC pattern, each of the roles and their relationships:
 
 ![Model-View-Controller Roles](/images/mvc_role_diagram.png)
 
 Why use MVC?
 ---
 
-With the roles of MVC defined, the next question is why do they matter. What are the benefits of MVC? How do we make use of MVC most effectivly to realize those benefits? 
+With the roles of MVC defined, the next question is why do they matter. What are the benefits of MVC? How do we make use of MVC most effectively to realize those benefits? 
 
 These are three main benefits I have discovered.
 

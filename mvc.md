@@ -135,6 +135,7 @@ The gospel of MVC as I've come to understand it comes down to three carefully ch
 
 ### Definitions of MVC
 
+MVC is a modularization pattern that classifies all modules in the system into three roles:
 
 * **Model:** Methods to consistently store, query and alter important data
 * **View:** Static assets and methods for communicating data and interface to human or computer clients

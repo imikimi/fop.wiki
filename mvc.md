@@ -1,6 +1,7 @@
 
 Understanding Model-View-Controller
 ==================
+<cite>by Shane Brinkman-Davis</cite>
 
 The Model-View-Controller pattern (MVC) was first [described](http://heim.ifi.uio.no/~trygver/1979/mvc-1/1979-05-MVC.pdf) at Xerox PARC by Trygve Reenskaug in 1979:
 
@@ -8,7 +9,7 @@ The Model-View-Controller pattern (MVC) was first [described](http://heim.ifi.ui
 
 > <cite>[Trygve Reenskaug](http://heim.ifi.uio.no/~trygver/themes/mvc/mvc-index.html)</cite>
 
-Since then it has become the central pattern of virtually every application framework from the desktop to the web to mobile. I've learned MVC from using frameworks such as Rails and Cocoa, but I never felt I fully understood it. I wanted to understand MVC better, so I went in search of answers. After considerably more effort than I expected, I think I found them. This page is my current, best understanding of what MVC is and why it matters.
+Since then it has become the central pattern of virtually every application framework from the desktop to the web to mobile. I've learned MVC from frameworks such as Rails and Cocoa, but my understanding lacked clarity. I wanted to understand MVC better, so I went in search of answers. After considerably more effort than I expected, I think I found some. This page is my current, best understanding of what MVC is and why it matters.
 
 What is MVC?
 ----

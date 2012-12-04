@@ -23,7 +23,7 @@ Let's start with a simple, visual definition.
 ### into modules with three well-defined roles:
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_3.PNG)
 
-The struture of a well organized MVC system is usually fairly simple. In general, there can be any number of model, view and controller modules. The communication channels between modules are restricted by an important rule: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other. Though not a rule, one more restriction is typically observed. Usually each view has only one controller associated with it.
+The structure of a well organized MVC system is usually fairly simple. In general, there can be any number of model, view and controller modules. The communication channels between modules are restricted by an important rule: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other. Though not a rule, one more restriction is typically observed. Usually each view has only one controller associated with it.
 
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_4.PNG)
 
@@ -110,14 +110,14 @@ In a monolithic system there are many opportunities for coupling artifacts. Chan
 
 MVC creates a strongly decoupled system. By minimizing the interface between each part and making sure each concern is handled by the right component, most changes only effect the component being changed. Decoupled views, for example, can change their presentation and even present new slices and summations of the data with no change to any models and little change to its controller.
 
-Decoupling the model allows all kinds of changes to be made without touching controllers or views. It is nearly trivial to maintain backward compatibility when changing a file format: make two models, one for each version. It is much easier to add or remove information from a decoupled model. Placing all model related code inside a well defined module also makes it easy to make powerful changes to its performance. For example, it becomse much easier to add indexes for accelerating queries.
+Decoupling the model allows all kinds of changes to be made without touching controllers or views. It is nearly trivial to maintain backward compatibility when changing a file format: make two models, one for each version. It is much easier to add or remove information from a decoupled model. Placing all model related code inside a well defined module also makes it easy to make powerful changes to its performance. For example, it becomes much easier to add indexes for accelerating queries.
 
 Sometimes it is impossible to make changes in a monolithic system that are trivial in a well modularized MVC system. Decoupling can make the impossible possible. Changes which were previously difficult can become easy, and programmer productivity typically skyrockets. The bottom line is model, view and controller modules can evolve much faster independently than they can as a monolithic whole.
 
 An Alternative Description
 ---
 
-Many great people have contributed to MVC over the past 30+ years. Apple has been a strong proponent of MVC design for at least 15 years since the introduction of OSX. The modern Macintosh operating system is based strongly on Objective-C which in turn is a marriage of C and SmallTalk. Since MVC was the "SmallTalk way", it's only natural for OSX to follow. Apple has a nice description of MVC in their documentation:
+Many great people have contributed to MVC over the past 30+ years. Apple has been a strong proponent of MVC design since 2002 with the introduction of OSX. The modern Macintosh operating system is based strongly on Objective-C which in turn is a marriage of C and SmallTalk. Since MVC was the "SmallTalk way", it's only natural for OSX to follow. Apple has a nice description of MVC:
 
 > The Model-View-Controller design pattern (MVC) is quite old. Variations of it have been around at least since the early days of Smalltalk. It is a high-level pattern in that it concerns itself with the global architecture of an application and classifies objects according to the general roles they play in an application. It is also a compound pattern in that it comprises several, more elemental patterns.
 
@@ -135,9 +135,9 @@ The gospel of MVC as I've come to understand it comes down to three carefully ch
 ### Definitions of MVC
 
 
-* **Model:** The methods to consistently store, querying and altering the system's important data
-* **View:** A set of static assets and minimal methods for communicating data to the user or computer client
-* **Controller:** The methods for receiving, interpreting, validating and responding to user inputs and other external events
+* **Model:** Methods to consistently store, query and alter important data
+* **View:** Static assets and methods for communicating data and interface to human or computer clients
+* **Controller:** Methods for receiving, interpreting, validating, acting on and responding to client inputs or other events
 
 ### Benefits of MVC
 
@@ -145,4 +145,5 @@ The gospel of MVC as I've come to understand it comes down to three carefully ch
 2. MVC is an excellent way to compartmentalize complexity and isolate mental modes.
 3. The model, view and controller can evolve much faster independently than they could as a monolithic whole.
 
+<a rel="license" href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by/3.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported License</a>.
 (c) Shane Brinkman-Davis, December 2012

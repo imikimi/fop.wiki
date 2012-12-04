@@ -62,7 +62,7 @@ Why use MVC?
 
 With the roles of MVC defined, the next question is why do they matter. What are the benefits of MVC? How do we make use of MVC most effectively to realize those benefits? 
 
-These are three main benefits I have discovered.
+There are three main benefits I have discovered.
 
 ### Separation of Concerns
 
@@ -80,15 +80,15 @@ MVC concerns by function:
 
 MVC concerns by expertise:
 
-* **Model:** reliability, consistency and efficient queries, mutations and storage.
+* **Model:** data reliability, data consistency, query efficiency, update efficiency and storage-size efficiency
 * **View:** graphic design, information presentation and UX
 * **Controller:** expertise in the problem domain and coordinating the other concerns
 
 MVC concerns by people:
 
-* **Model:** Algorithm and Data Engineers
-* **View:** Designers and Artists
-* **Controller:** Experts in what the System needs to do
+* **Model:** algorithm and data-engineers
+* **View:** designers and artists
+* **Controller:** experts in what the system needs to do
 
 These are very different people. Sometimes we are forced to wear more than one of these hats, but ideally we would have different people responsible for each concern. MVC lets people with different expertise focus on what they do best.
 

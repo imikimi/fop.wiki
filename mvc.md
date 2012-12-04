@@ -18,7 +18,7 @@ Let's start with a simple, visual definition.
 
 ![Monolithic Program](/images/mvc_decoupling_1.PNG)
 
-### and pulling it apart it...
+### and pulling it apart...
 ![Separating out roles](/images/mvc_decoupling_2.PNG)
 
 ### into modules with three well-defined roles:
@@ -103,7 +103,7 @@ The MVC concerns closely parallel how we learn and think and the kind of special
 
 MVC is a good modularization pattern because it isolates three major modes of thinking. All the hard-analytical work of the system is isolated in models and can be done while ignoring everything else. The creative, intuitive and emotional work of a view can be done without worrying about any analytical concerns. The only sane way to make sure every user's needs get met is to ignore the *details* and instead focus on the big picture. That happens in controllers. Good MVC design not only modularizes code but it also compartmentalizes our mental modes for working on the code.
 
-### Couping & Evolution
+### Coupling & Evolution
 
 Perhaps the most important aspect of MVC concerns the long term maintainability of code. MVC decouples the system's three main components allowing them to evolve independently.
 

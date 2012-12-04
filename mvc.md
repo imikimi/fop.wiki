@@ -12,7 +12,7 @@ Since then it has become the central pattern of virtually every application fram
 
 What is MVC?
 ----
-
+Let's start with a simple, visual definition.
 ### MVC is a pattern for taking a program...
 
 ![Monolithic Program](/images/mvc_decoupling_1.PNG)
@@ -23,7 +23,7 @@ What is MVC?
 ### into three well-defined roles with well-defined relationships:
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_3.PNG)
 
-In general, there can be any number of models, views and controllers. The communication channels between the MVC components has an intentional limitation, though: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other.
+In general, there can be any number of model, view and controller modules. The communication channels between the modules has an intentional limitation, though: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other.
 
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_4.PNG)
 

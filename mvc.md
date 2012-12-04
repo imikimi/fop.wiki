@@ -23,7 +23,7 @@ Let's start with a simple, visual definition.
 ### into modules with three well-defined roles:
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_3.PNG)
 
-In general, there can be any number of model, view and controller modules. The communication channels between the modules has an one important limitation: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other.
+The struture of a well organized MVC system is usually fairly simple. In general, there can be any number of model, view and controller modules. The communication channels between modules are restricted by an important rule: connections are only allowed between controllers and other modules. Non-controller modules should never talk directly to each other. Though not a rule, one more restriction is typically observed. Usually each view has only one controller associated with it.
 
 ![Model-View-Controller (MVC)](/images/mvc_decoupling_4.PNG)
 
@@ -94,26 +94,25 @@ These are very different people. Sometimes we are forced to wear more than one o
 
 ### Managing Complexity and Mental Modes
 
-MVC is an abstraction, and like many abstractions it adds complexity. However, like good abstractions, it helps compartmentalize complexity. MVC can dramatically reduce the amount of complexity in each part of the system.
+MVC is an abstraction, and like many abstractions it adds complexity. However, like good abstractions, it compartmentalizes complexity. MVC can dramatically reduce the complexity of each part of the system.
 
-MVC is a special case of the general concept of modularity. It is a surprisingly good first-pass for designing a system's modularity. But why? Why is it usually better than the alternatives? The core reason is the concerns MVC uses to define module boundaries are exceptionally well aligned with the real-world. 
+MVC is a special case of the general concept of modularity, and is a surprisingly good first-pass for designing a system's modularity. Why is it better than the alternatives? The core reason is the concerns MVC uses to define module boundaries are exceptionally well aligned with the real-world. 
 
-The MVC concerns closely parallel how we learn and think and the kind of specialists society produces. The model reflects a highly analytical mindset whereas the view requires the most creative thinking. The controller is the most political. It must balance the needs of many conflicting concerns.
+The MVC concerns closely parallel how we learn and think and the kind of specialists society produces. The model reflects a highly analytical mindset whereas the view requires the most creative thinking. The controller is the most political because it must balance the needs of many potentially conflicting concerns.
 
-MVC is a good modularization for so many systems because the analytical work of the system can be done while ignoring everything else. The creative, intuitive and emotional work is best done without worrying about analytical concerns, and the only sane way to make sure every component's needs get met is to ignore the *details* of how they get done and instead focus on the whole picture. Good MVC design not only modularizes the code but also our mental modes for working on the code.
+MVC is a good modularization pattern because it isolates three major modes of thinking. All the hard-analytical work of the system is isolated in models and can be done while ignoring everything else. The creative, intuitive and emotional work of a view can be done without worrying about any analytical concerns. The only sane way to make sure every user's needs get met is to ignore the *details* and instead focus on the big picture. That happens in controllers. Good MVC design not only modularizes code but it also compartmentalizes our mental modes for working on the code.
 
 ### Couping & Evolution
 
-
 Perhaps the most important aspect of MVC concerns the long term maintainability of code. MVC decouples the system's three main components allowing them to evolve independently.
 
-In a monolithic system there are many opportunities for coupling artifacts. Changes to the visual layout, data-hiding or visual encoding can effect data on disk. They can even break backward compatibility. In the other direction, changes in how data is stored such as adding or removing fields, or restructuring for increased reliability, consistency or efficiency could break views or be exposed directly to the end user. Not only do changes anywhere in the system potentially effect all other parts of the system, but because of those large scale implications, in large projects any number of people may need to be consulted before proceeding.
+In a monolithic system there are many opportunities for coupling artifacts. Changes to the visual layout, data-hiding or visual encoding are much more likely to effect data on disk. They may even break file backward compatibility. In the other direction, changes in how data is stored such as adding or removing fields, or restructuring for increased reliability, consistency or efficiency are in danger of breaking views or being exposed directly to the end user. Not only do changes anywhere in the system potentially effect all other parts of the system, but because of those large scale implications, in large projects any number of people may need to be consulted before making those changes.
 
-MVC creates a strongly decoupled system. By minimizing the interface between each part and making sure each concern is handled by the right component, most changes only effect the component being changed. Decoupled views, for example, can change their presentation and even present new slices and summations of the data with no change to the model and little change to the controller.
+MVC creates a strongly decoupled system. By minimizing the interface between each part and making sure each concern is handled by the right component, most changes only effect the component being changed. Decoupled views, for example, can change their presentation and even present new slices and summations of the data with no change to any models and little change to its controller.
 
-Decoupling the model allows all kinds of changes to be made without touching the controllers or views. It is nearly trivial to maintain backward compatibility when changing a file format: make two models, one for each version. It is much easier to add or remove information from the model. Placing all model related code behind a well defined API allows you do make powerful changes to the performance of the model such as adding indexes for accelerated queries.
+Decoupling the model allows all kinds of changes to be made without touching controllers or views. It is nearly trivial to maintain backward compatibility when changing a file format: make two models, one for each version. It is much easier to add or remove information from a decoupled model. Placing all model related code inside a well defined module also makes it easy to make powerful changes to its performance. For example, it becomse much easier to add indexes for accelerating queries.
 
-Sometimes it is impossible to make changes in a monolithic system that are trivial in a well modularized MVC system. Decoupling allows changes which were previously impossible and increases programmer productivity. The model, view and controller can evolve much faster independently than they could as a monolithic whole.
+Sometimes it is impossible to make changes in a monolithic system that are trivial in a well modularized MVC system. Decoupling can make the impossible possible. Changes which were previously difficult can become easy, and programmer productivity typically skyrockets. The bottom line is model, view and controller modules can evolve much faster independently than they can as a monolithic whole.
 
 An Alternative Description
 ---

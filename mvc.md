@@ -1,5 +1,5 @@
 
-Understanding Model-View-Controller
+The Essence of MVC
 ==================
 <cite>by Shane Brinkman-Davis</cite>
 

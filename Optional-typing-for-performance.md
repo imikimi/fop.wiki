@@ -1,8 +1,8 @@
 ## SBD Proposal (December 2012)
 
-### Creating Optimized Objects:
+### Creating Optimized Objects
 
-1. every class has a prototype object (waving hands here for the moment)
+1. every class has a prototype object
 2. prototype object is like any prototyping language - you can define methods and members on it
 3. then you invoke one of
 ```

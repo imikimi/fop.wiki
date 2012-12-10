@@ -10,7 +10,7 @@
 
 Observation: Problems 1, 2, 6 and 7 can mostly be overcome with a [tracing JIT](http://en.wikipedia.org/wiki/Tracing_just-in-time_compilation).
 
-The problem points that no dynamic language has overcome are 3, 4 & 5.
+Problems purely dynamic languages can't overcome: 3, 4 and 5. Dynamically typed data structures cannot compete with statically typed ones.
 
 ### Performance Problems with Variable Member Lists (#5)
 

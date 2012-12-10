@@ -14,11 +14,11 @@ The problem points that no dynamic language has overcome are 3, 4 & 5.
 
 ### Performance Problems with Typeless Pointers
 
-a. can be nil
-b. objects they point to can have different types at different times
+1. can be nil
+2. objects they point to can have different types at different times
   1. have to perform method dispatch on invocation
-  2. can't inline method instructions
-c. can't inline values
-  1. will trigger a CPU cache miss to access
-  2. bytes of overhead / object for the heap object "box"
+  2. can't inline methods
+3. can't inline values
+  1. access causes CPU cache miss
+  2. byte overhead / object for the heap object "box"
   3. allocation / deallocation CPU costs (garbage collection)

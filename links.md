@@ -2,6 +2,10 @@
 
 [[Stanford EE380 Colloquiums]]
 
+# Practical Advice
+
+* [Why Languages Fail](https://pointersgonewild.wordpress.com/2012/06/07/why-do-most-new-languages-fail/)
+
 # Inspiring Talks
 
 * [Normal Considered Harmful](http://www.youtube.com/watch?v=FvmTSpJU-Xc&feature=youtu.be) <cite>Alan Kay</cite>

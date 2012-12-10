@@ -1,3 +1,5 @@
+Plan is to use [[optional typing for performance]].
+
 ### Problems with Dynamic Typing for Performance
 
 1. typeless locals

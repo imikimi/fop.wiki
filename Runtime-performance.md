@@ -1,12 +1,12 @@
 ### Problems with Dynamic Typing for Performance
 
-1. locals are typeless pointers
-2. method parameters / return values are typeless pointers
-3. members are typeless pointers
-4. arrays are arrays of typeless pointers
+1. typeless locals
+2. typeless method inputs / outputs
+3. typeless members
+4. typeless arrays
 5. variable member lists - members can be added/removed at runtime
 6. object methods can change over time
-7. class inheritance can change over time (adding modules dynamically in ruby for example)
+7. class inheritance can change over time (mixins)
 
 Observation: Problems 1, 2, 6 and 7 can mostly be overcome with a [tracing JIT](http://en.wikipedia.org/wiki/Tracing_just-in-time_compilation).
 

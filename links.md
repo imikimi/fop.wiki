@@ -4,6 +4,10 @@
 
 # Practical Advice
 
+> Ken taught me that thinking before debugging is extremely important. If you dive into the bug, you tend to fix the local issue in the code, but if you think about the bug first, how the bug came to be, you often find and correct a higher-level problem in the code that will improve the design and prevent further bugs.
+> <cite>[Ken Thompson Programming Advice](http://www.informit.com/articles/article.aspx?p=1941206)</cite>
+> > Argument for POET and providing tools for visualizing / exposing your model much better. - SBD
+
 * [Why Languages Fail](https://pointersgonewild.wordpress.com/2012/06/07/why-do-most-new-languages-fail/)
 
 # Inspiring Talks

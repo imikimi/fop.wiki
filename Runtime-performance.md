@@ -12,6 +12,10 @@ Observation: Problems 1, 2, 6 and 7 can mostly be overcome with a [tracing JIT](
 
 The problem points that no dynamic language has overcome are 3, 4 & 5.
 
+### Performance Problems with Variable Member Lists
+
+Members are stored in some sort of Hash. As such, there is additional memory overhead. There is also computational runtime overhead for every get and set.
+
 ### Performance Problems with Typeless Pointers
 
 1. can be nil

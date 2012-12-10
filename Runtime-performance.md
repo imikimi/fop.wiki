@@ -8,7 +8,11 @@
 6. object methods can change over time
 7. class inheritance can change over time (adding modules dynamically in ruby for example)
 
-Problem's with typeless pointers for optimizing
+Observation: Problems 1, 2, 6 and 7 can mostly be overcome with a [tracing JIT](http://en.wikipedia.org/wiki/Tracing_just-in-time_compilation).
+
+The problem points that no dynamic language has overcome are 3, 4 & 5.
+
+### Performance Problems with Typeless Pointers
 
 a. can be nil
 b. objects they point to can have different types at different times
@@ -18,5 +22,3 @@ c. can't inline values
   1. will trigger a CPU cache miss to access
   2. bytes of overhead / object for the heap object "box"
   3. allocation / deallocation CPU costs (garbage collection)
-
-Observation: Problems 1, 2, 6 and 7 can mostly be overcome with a [tracing JIT](http://en.wikipedia.org/wiki/Tracing_just-in-time_compilation).

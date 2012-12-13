@@ -143,7 +143,7 @@ MVC is a modularization pattern that classifies all modules in the system into t
 
 ### Benefits of MVC
 
-1. MVC allows data-engineers, UX designers and system experts focus on what they do best.
+1. MVC allows data-engineers, UX designers and system experts to focus on what they do best.
 2. MVC is an excellent way to compartmentalize complexity and isolate mental modes.
 3. The model, view and controller can evolve much faster independently than they could as a monolithic whole.
 

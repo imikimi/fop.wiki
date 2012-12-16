@@ -22,3 +22,6 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 * [[Languages]]
 * [[history of programming]]
 * [[encyclopedia of computer science]]
+
+# Meeting Minutes
+* [[2012-12-16 Meeting Minutes]]

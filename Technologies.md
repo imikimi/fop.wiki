@@ -19,6 +19,8 @@
 
 * [[Environments]]
 * [[Post-parallel-branching]]
+* [[GC]]
+* [[JIT]]
 
 ## Single-Threaded Performance
 

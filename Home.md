@@ -24,6 +24,7 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 
 # Encyclopedia of Programming
 * [[Languages]]
+* [[Language Popularity]]
 * [[history of programming]]
 * [[encyclopedia of computer science]]
 

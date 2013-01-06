@@ -24,7 +24,7 @@ Ruby does several things here that, to me at least, minimize the problem.
   * ruby already defines the ".." operator, but it would be a nice alternative. &&. is "logically" consistent with the original pattern, but my_obj..invoke_method is visually cleaner (this could be a view option ;)
 * All Nil pointers point a real object - and instance of the NilClass. You can convert Ruby to work like Objective-C with the following code:
 
-```
+``` Ruby
 class NilClass
   def method_missing; nil; end
 end

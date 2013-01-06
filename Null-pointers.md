@@ -24,8 +24,17 @@ Ruby does several things here that, to me at least, minimize the problem.
   my_obj && my_obj.invoke_method # logically equivalent to Objective-C
   ```
 * The ruby "AndAnd" gem provides a nice, steamlined version: my_obj.andand.invoke_method
-* (not in ruby) an obvious syntactic solution would be to refine it down to my_obj &&. invoke_method
-  * ruby already defines the ".." operator, but it would be a nice alternative. &&. is "logically" consistent with the original pattern, but my_obj..invoke_method is visually cleaner (this could be a view option ;)
+* (not in ruby) an obvious syntactic solution would be to refine it down to:
+  ```ruby
+  my_obj &&. invoke_method
+
+  # or
+
+  # ruby already has a ".." operator, but it would be a nice alternative. 
+  # &&. is "logically" consistent, but '..' is visually nicer
+  # of course, in model-based programming, this is just a "view" option
+  my_obj..invoke_method 
+  ```
 * All Nil pointers point a real object - and instance of the NilClass. You can convert Ruby to work like Objective-C with the following code:
 
 ```ruby

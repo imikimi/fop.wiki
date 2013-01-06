@@ -1,8 +1,9 @@
-### Shane Brinkman-Davis' Thoughts
+----
+## Shane Brinkman-Davis' Thoughts
 
 Here is a random summary of all the implications I'm aware of:
 
-----
+### Language Options
 
 * Option: optional, never-null pointers. Note: You still need nullable pointers otherwise your linked-lists never end. This can work, but IMO, it's "static-typing-creep". I've become pretty anti typing-for-safety.
 
@@ -12,13 +13,16 @@ Here is a random summary of all the implications I'm aware of:
 
 * Option: Hoare talks about disjoint sets as an alternative to pointers, but he correctly points out it is unrealistically cumbersome.
 
-----
+### The Ruby Way
 
 Part of the problem is syntactical. Testing to see if a pointer is NULL before using it is tedious in many languages.
 
 Ruby does several things here that, to me at least, minimize the problem.
 
-* Ruby's logic system, specifically && and || make dealing with NULL pointers syntactically elegant: my_obj && my_obj.invoke_method # logically equivalent to Objective-C
+* Ruby's logic system, specifically && and || make dealing with NULL pointers syntactically elegant: 
+  ```ruby
+  my_obj && my_obj.invoke_method # logically equivalent to Objective-C
+  ```
 * The ruby "AndAnd" gem provides a nice, steamlined version: my_obj.andand.invoke_method
 * (not in ruby) an obvious syntactic solution would be to refine it down to my_obj &&. invoke_method
   * ruby already defines the ".." operator, but it would be a nice alternative. &&. is "logically" consistent with the original pattern, but my_obj..invoke_method is visually cleaner (this could be a view option ;)

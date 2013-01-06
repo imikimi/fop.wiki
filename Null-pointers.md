@@ -46,11 +46,18 @@ Ruby does several things here that, to me at least, minimize the problem.
   end
   ```
 
-Another part of the problem is libraries. In ObjC, a NULL dereference crashes your program. But in Javascript, a NULL reference simply terminates the event that was being processed. In any type-safe language (Java, C#, Javascript, Ruby, etc...), it is straightforward to create event systems with this behavior.
+### Libraries, Erlang and the Larger Problem
+Another part of the problem is libraries. In ObjC, a NULL dereference crashes your program. This is clearly unfortunate. But in Javascript, a NULL reference simply terminates the event that was being processed. In any type-safe language (Java, C#, Javascript, Ruby, etc...), it is straightforward to create event systems with this behavior.
 
 Erlang's notion of "let it fail" is pretty good. Instead of preventing crashing, Erlang encourages it. On any error, crash!. Their solution to is making it easy to setup monitoring processes that get notified when other processes crash. A monitor can then trivially restart the crashed process. This isn't too different from Javascript event termination on error.
 
-At the language level, I think Ruby's system, possibly with the &&. operator, is the right answer. That means Nil is an instance of NilClass - and is a fully functional object. We use Ruby-Truth ("false and nil are false, everything else is true"). The && and || operators become: (a ? b : nil) and (a ? a : b) respectively.
+### My Language Design Choice
+
+At the language level, I think Ruby's system, possibly with the &&. operator, is the right answer. Specifically:
+
+* Nil is an instance of NilClass - and is a fully functional object
+* We use Ruby-Truth ("false and nil are false, everything else is true")
+* The && and || operators are implemented as (a ? b : nil) and (a ? a : b) respectively
 
 I think we can achieve Erlang-like elegance for process management through good libraries.
 

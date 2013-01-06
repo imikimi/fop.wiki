@@ -23,7 +23,10 @@ Ruby does several things here that, to me at least, minimize the problem.
   ```ruby
   my_obj && my_obj.invoke_method # logically equivalent to Objective-C
   ```
-* The ruby "AndAnd" gem provides a nice, steamlined version: my_obj.andand.invoke_method
+* The ruby "AndAnd" gem provides a nice, steamlined version: 
+  ```ruby
+  my_obj.andand.invoke_method
+  ```
 * (not in ruby) an obvious syntactic solution would be to refine it down to:
   ```ruby
   my_obj &&. invoke_method

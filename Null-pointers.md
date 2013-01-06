@@ -1,4 +1,3 @@
-----
 ## Shane Brinkman-Davis' Thoughts
 
 Here is a random summary of all the implications I'm aware of:
@@ -42,7 +41,7 @@ Ruby does several things here that, to me at least, minimize the problem.
 
   ```ruby
   class NilClass
-    def method_missing; nil; end
+    def method_missing(method_name,*args); nil; end
   end
   ```
 

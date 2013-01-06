@@ -37,11 +37,11 @@ Ruby does several things here that, to me at least, minimize the problem.
   ```
 * All Nil pointers point a real object - and instance of the NilClass. You can convert Ruby to work like Objective-C with the following code:
 
-```ruby
-class NilClass
-  def method_missing; nil; end
-end
-```
+  ```ruby
+  class NilClass
+    def method_missing; nil; end
+  end
+  ```
 
 Another part of the problem is libraries. In ObjC, a NULL dereference crashes your program. But in Javascript, a NULL reference simply terminates the event that was being processed. In any type-safe language (Java, C#, Javascript, Ruby, etc...), it is straightforward to create event systems with this behavior.
 

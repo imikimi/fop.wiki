@@ -38,7 +38,7 @@ Ruby does several things here that, to me at least, minimize the problem.
   # of course, in model-based programming, this is just a "view" option
   my_obj..invoke_method 
   ```
-* All Nil pointers point a real object - and instance of the NilClass. You can convert Ruby to work like Objective-C with the following code:
+* In Ruby, Nil is an instance of NilClass and is fully functional, customizable object. You can convert Ruby to work like Objective-C with the following three lines of code:
 
   ```ruby
   class NilClass

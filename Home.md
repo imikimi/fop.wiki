@@ -21,6 +21,7 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 * [[links]]
   * [[stanford-ee380-colloquiums]]
 * [[prior art]]
+* [[language design topics]]
 
 # Encyclopedia of Programming
 * [[Languages]]

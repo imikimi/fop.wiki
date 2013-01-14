@@ -184,3 +184,5 @@
 ## Misc
 
 > "All understanding begins with our not accepting the world as it appears." -<cite>Susan Sontag</cite>
+
+> "You can’t improve what you can’t measure." -<cite>Eric Reis</cite> - counter-point: http://techcrunch.com/2013/01/12/what-games-are-the-fun-boson-does-not-exist/

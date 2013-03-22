@@ -12,6 +12,9 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 
 * [[Technologies]]
 
+# Failures in Modern Programming
+* [[Terrible Programming UI]]
+
 # Research
 * [[people]]
 * [[links]]

@@ -1,5 +1,6 @@
+# Bad Compiler Errors
 
-# Provide Details
+### Insufficient Details (POETic failure)
 
 This is the entirety of the OpenGL ES 2.0 linker error (iOS6):
 

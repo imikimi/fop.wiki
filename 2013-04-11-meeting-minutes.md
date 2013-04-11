@@ -4,7 +4,7 @@
 * Jason S.  **i believe programming should be like star trek**
 * Shane B.  ?
 * Jason S.  when they tell the computer to do something, they describe the broad logic and then refine their program based upon feedback from the computer
-* Shane B.  yes! in principle that is exactly the goal; I am thinking a lot about a "**postpone everything**" methodology. Put off everything until it absolutely must be added. This is a bit like lazy evaluation generalized to all aspects of development.
+* Shane B.  yes! in principle that is exactly the goal; I am thinking a lot about a **postpone everything** methodology. Put off everything until it absolutely must be added. This is a bit like lazy evaluation generalized to all aspects of development.
 * Jason S.  yeah; btw, **i am enamored with promises and lazy evaluation**, in general
 * Shane B.  What is the absolute minimum you have to tell the computer to get your logic executing. Then refine where needed. Any you can do it all at runtime - so you can write meta-code to further simplify your "minimum logic". I think lazy eval is great - like the new Active-Record query builder
 * Jason S.  yeah

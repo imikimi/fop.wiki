@@ -1,8 +1,10 @@
-# Delay as long as Possible
+# Programming Language Design
+## Delay as long as Possible
 
-(SBD) This is a design principle I am working on fleshing out. They key observation is you should remove any and all possible obstacles between a programmer's idea of what they want to do and having running code.
+### Principle
+> Remove any and all possible obstacles between a programmer's idea and running code.
 
-Potential obstacles:
+### Potential obstacles
 * optimization
 * lack of visibility into how a library works
 * declarations (type, etc)
@@ -10,7 +12,11 @@ Potential obstacles:
 * setting up an environment
 * compiling, linking, preprocessing, etc...
 
-### For performance
+### For Productivity
+
+This is good for productivity almost by definition. A counter-argument may be tools optimized for new projects sacrifice productivity on larger projects.
+
+### For Performance
 
 In addition to increased productivity, I believe this is the best way to get maximum performance out of a system. Today's computers are so complex and varied that any (lossy) pre-computation on one machine can lead to inferior performance on all others. Maximum performance requires full knowledge of the source code and the particular runtime environment and up-to-the-moment resource availability.
 

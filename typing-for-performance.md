@@ -18,10 +18,10 @@ The key to high-performance computation data locality. Place data  accessed clos
 
 ## Not the Problem...
 
-### Dynamic Definitions
-It isn't dynamic class & method definition. Class and method definitions don't typically change much after the setup phase of a program. We can optimize method invocation as aggressively as static languages as long as we know how to invalidate our optimizations if there are new class/method definitions.
+### Dynamic Definitions are not performance problems
+Class and method definitions don't typically change much after the setup phase of a program. We can optimize method invocation as aggressively as static languages as long as we know how to invalidate our optimizations if there are new class/method definitions.
 
-### Dynamic Method Invocation
+### Dynamic Method Invocation is not a performance problem
 
 The problem is when you invoke a method on an object you have to look up what method should respond to the message. This is effectively a hash look up. In a static language the caller can have a direct address of the method code an immediately begin execution without any lookups. This seemingly large cost can be minimized with a few basic algorithms such as keeping a list of the most used methods for an object. For invocations on objects you have a pointer to, Objective-C has shown dynamic invocation can be competitive with static invocation. (TODO: get #s on Objective-C vs non-virtual C++ vs virtual C++ invocations).
 

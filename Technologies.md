@@ -10,6 +10,8 @@
 * [[Interactive-Execution]]
 * [[Full-stack POET]]
 
+[[MIP ideas]] - ideas for using MOP, IE and POET
+
 ## The Programming Model
 
 * Ruby-like
@@ -19,6 +21,8 @@
 
 * [[Environments]]
 * [[Post-parallel-branching]]
+* [[GC]]
+* [[JIT]]
 
 ## Single-Threaded Performance
 

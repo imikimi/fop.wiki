@@ -184,3 +184,7 @@
 ## Misc
 
 > "All understanding begins with our not accepting the world as it appears." -<cite>Susan Sontag</cite>
+
+> "You can’t improve what you can’t measure." -<cite>Eric Reis</cite>
+> 
+> "Games are essentially chaotic systems. In a chaotic system you can look at the initial starting conditions and the topology of a simulation and try to predict the interactions of strange attractors as much as you like, but you generally don’t really get what the hell the simulation is doing until you observe it in motion. The system is too sensitive, the patterns too hard to interpret and the situation too emergent." -<cite>[Tadhg Kelly](http://techcrunch.com/2013/01/12/what-games-are-the-fun-boson-does-not-exist/)</cite>

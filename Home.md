@@ -10,15 +10,13 @@ This is a Wiki for the next stage of Dref/Flow/River etc. For internal user by J
 * [[principles]]
 * [[quotes]]
 
-<<<<<<< HEAD
 # Design
 
 * [[Programming Language Design]]
-=======
+
 # FoP Source Doc
 
 * [[river]]
->>>>>>> 1246bfc770837139984a17262fdcb7b077517ad3
 
 # Project Details
 
